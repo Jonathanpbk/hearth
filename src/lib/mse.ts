@@ -108,7 +108,22 @@ function initSourceBuffer(
       }
     }
 
-    sb.addEventListener("updateend", () => { busy = false; pump(); });
+    sb.addEventListener("updateend", () => {
+      busy = false;
+      if (ms.readyState === "open") {
+        // Live streams rarely start at t=0. Jump to the first buffered frame
+        // so playback does not sit waiting at a gap before the received data.
+        if (sb.buffered.length > 0) {
+          const start = sb.buffered.start(0);
+          if (video.currentTime < start) video.currentTime = start;
+        }
+        // The autoplay attribute waits until the browser judges it has
+        // "enough" data buffered. Call play() explicitly so playback starts
+        // as soon as the first frames arrive, as go2rtc's own player does.
+        if (video.paused) void video.play().catch(() => {});
+      }
+      pump();
+    });
     sb.addEventListener("error", (ev) => console.error("[MSE] SourceBuffer error:", ev));
 
     ws.addEventListener("message", (ev) => {

@@ -2,6 +2,16 @@
 
 All notable Hearth changes are recorded in this file.
 
+## [1.1.2] - 2026-12-04
+
+### Fixed
+
+- Started MSE camera streams as soon as the first frames arrive, and skipped to the first buffered frame, removing a multi-second black screen on H.265 cameras.
+
+### Security
+
+- Updated React Router to 7.18.7 and Vitest to 5.1.2 to clear newly published security advisories.
+
 ## [1.1.1] - 2026-09-08
 
 ### Fixed
