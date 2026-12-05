@@ -76,7 +76,7 @@ export const mockEntities: Record<string, MockEntity> = {
       ],
     },
   },
-  "fan.dreo": {
+  "fan.living_room_fan": {
     state: "on",
     attributes: {
       friendly_name: "Dreo fan",
@@ -85,27 +85,27 @@ export const mockEntities: Record<string, MockEntity> = {
       preset_modes: ["normal", "natural", "turbo"],
     },
   },
-  "switch.dreo_horizontally_oscillating": {
+  "switch.living_room_fan_horizontal_oscillation": {
     state: "off",
     attributes: { friendly_name: "Horizontal oscillation" },
   },
-  "switch.dreo_vertically_oscillating": {
+  "switch.living_room_fan_vertical_oscillation": {
     state: "off",
     attributes: { friendly_name: "Vertical oscillation" },
   },
-  "input_boolean.dreo_custom_oscillation": {
+  "input_boolean.living_room_fan_custom_oscillation": {
     state: "off",
     attributes: { friendly_name: "Custom oscillation" },
   },
-  "input_number.dreo_left_angle": {
+  "input_number.living_room_fan_left_angle": {
     state: "-15",
     attributes: { friendly_name: "Left angle" },
   },
-  "input_number.dreo_right_angle": {
+  "input_number.living_room_fan_right_angle": {
     state: "15",
     attributes: { friendly_name: "Right angle" },
   },
-  "input_number.dreo_oscillation_delay": {
+  "input_number.living_room_fan_oscillation_delay": {
     state: "5",
     attributes: { friendly_name: "Oscillation delay" },
   },

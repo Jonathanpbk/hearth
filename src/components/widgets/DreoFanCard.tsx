@@ -15,16 +15,16 @@ import {
 } from "../../lib/dreo-fan";
 import { EntityFallbackCard, EntityStatusBadge } from "../EntityStatus";
 
-const FAN_ID        = "fan.dreo";
-const H_OSC_ID      = "switch.dreo_horizontally_oscillating";
-const V_OSC_ID      = "switch.dreo_vertically_oscillating";
+const FAN_ID        = "fan.living_room_fan";
+const H_OSC_ID      = "switch.living_room_fan_horizontal_oscillation";
+const V_OSC_ID      = "switch.living_room_fan_vertical_oscillation";
 const PRESET_J      = "script.j_fan_position";
 const PRESET_A      = "script.ags_fan_position";
 const PRESET_TREAD  = "script.set_fan_to_treadmill_position";
-const CUSTOM_OSC_ID = "input_boolean.dreo_custom_oscillation";
-const LEFT_ANGLE_ID = "input_number.dreo_left_angle";
-const RIGHT_ANGLE_ID = "input_number.dreo_right_angle";
-const OSC_DELAY_ID  = "input_number.dreo_oscillation_delay";
+const CUSTOM_OSC_ID = "input_boolean.living_room_fan_custom_oscillation";
+const LEFT_ANGLE_ID = "input_number.living_room_fan_left_angle";
+const RIGHT_ANGLE_ID = "input_number.living_room_fan_right_angle";
+const OSC_DELAY_ID  = "input_number.living_room_fan_oscillation_delay";
 
 function pctToLevel(pct: number): number {
   return Math.min(9, Math.max(1, Math.round(pct / 11)));

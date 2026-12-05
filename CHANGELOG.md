@@ -2,6 +2,12 @@
 
 All notable Hearth changes are recorded in this file.
 
+## [1.1.3] - 2026-12-05
+
+### Changed
+
+- Updated the Dreo Fan card to the renamed Home Assistant entities (`fan.living_room_fan`, `switch.living_room_fan_*` and `input_*.living_room_fan_*`).
+
 ## [1.1.2] - 2026-12-04
 
 ### Fixed
