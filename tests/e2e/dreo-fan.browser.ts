@@ -67,7 +67,7 @@ test("Dreo custom oscillation delay uses the numeric stepper", async ({ page }) 
           message.type === "call_service" &&
           message.domain === "input_number" &&
           message.service === "set_value" &&
-          message.target?.entity_id === "input_number.dreo_oscillation_delay" &&
+          message.target?.entity_id === "input_number.living_room_fan_oscillation_delay" &&
           message.service_data?.value === 6
       );
     })
